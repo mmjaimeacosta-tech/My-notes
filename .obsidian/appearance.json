@@ -1,0 +1,16 @@
+{
+  "cssTheme": "Primary",
+  "theme": "moonstone",
+  "accentColor": "",
+  "enabledCssSnippets": [
+    "extended-colorschemes",
+    "floating-search-bar",
+    "floating-status-bar",
+    "its-frontmatter",
+    "notion-cards",
+    "minimal-cards",
+    "custom-rainbow-colors",
+    "custom-background"
+  ],
+  "showRibbon": true
+}
