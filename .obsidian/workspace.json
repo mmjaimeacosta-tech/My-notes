@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "000 - Home/Programación/🐙 Git y control de versiones.md",
+                "file": "000 - Home/Ciberseguridad/🔐Ciberseguridad.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "🐙 Git y control de versiones"
+              "title": "🔐Ciberseguridad"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "cb136c24b01e40e4",
@@ -200,23 +199,22 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "000 - Home/Programación/Drawing 2026-11-17 12.28.22.excalidraw.md",
+    "000 - Home/Programación/🐙 Git y control de versiones.md",
+    "000 - Home/Adjuntos/Pasted image 20261122223404.png",
+    "000 - Home/Adjuntos/Pasted image 20261122223356.png",
+    "000 - Home/Adjuntos/Pasted image 20261122223121.png",
+    "000 - Home/Adjuntos/Pasted image 20261122223016.png",
+    "000 - Home/Adjuntos/Pasted image 20261122180034.png",
     "000 - Home/Adjuntos/Pasted image 20261122152426.png",
     "000 - Home/Adjuntos/Pasted image 20261122152355.png",
     "000 - Home/Adjuntos/Pasted image 20261122142904.png",
     "000 - Home/Notas diarias/2026-11-20.md",
     "000 - Home/Adjuntos/Pasted image 20261120121120.png",
     "000 - Home/Adjuntos/Pasted image 20261120112646.png",
-    "000 - Home/Adjuntos/Pasted image 20261120105215.png",
-    "000 - Home/Adjuntos/Pasted image 20261120104928.png",
-    "000 - Home/Adjuntos/Pasted image 20261120104817.png",
-    "000 - Home/Adjuntos/Pasted image 20261120104744.png",
-    "000 - Home/Programación/🐙 Git y control de versiones.md",
     "000 - Home/Notas diarias/2026-11-18.md",
-    "000 - Home/Adjuntos/Pasted image 20261119230019.png",
     "000 - Home/Notas diarias/2026-11-19.md",
-    "000 - Home/Adjuntos/Pasted image 20261119175619.png",
     "000 - Home/Notas diarias/2026-11-17.md",
-    "000 - Home/Programación/Drawing 2026-11-17 12.28.22.excalidraw.md",
     "000 - Home/Programación/Sin título.canvas",
     "000 - Home/TaskNotes/Tasks/Terminar parte 1 de curso Git y GitHub.md",
     "000 - Home/Notas diarias/2026-11-13.md",

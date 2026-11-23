@@ -148,6 +148,9 @@ Las ramas (==🟡Branches==) en Git son como etiquetas a commits especificos, es
 ![[Pasted image 20261122152355.png|507]]
 ![[Pasted image 20261122152426.png|523]]
 
+## Paginas Wiki en GitHub
+
+Son paginas en los repos publicos que permiten documentar un proyecto de manera eficiente.
 ## Colaboración
 
 ### Flujo de trabajo típico
@@ -156,3 +159,33 @@ Las ramas (==🟡Branches==) en Git son como etiquetas a commits especificos, es
 3. Publique sus cambios en un repositorio remoto, en un lugar donde los demas puedan acceder (pushing)
 4. Otros desarrolladores deciden si le gustan tus cambios. Si es así, se fusionan al proyecto (pulling)
 5. Además, puedes pedir de forma proactiva a otro desarrollador que integre tus cambios en su copia  (pull request)
+
+![[Pasted image 20261122180034.png|897]]
+
+## Issues
+
+GitHub issues se utiliza para dar seguimiento de ideas, comentarios, tareas o errores. Los issues se pueden crear de varias maneras:
+- Desde un repositorio
+- Un elemento en una lista de tareas
+- Un comentario en un problema o pull request
+- una línea de código específica
+- Una consulta de URL
+
+### Creando un issue desde un repo
+
+![[Pasted image 20261122223016.png|727]]
+![[Pasted image 20261122223121.png|732]]
+- Agregar datos de issue
+- Utilice etiquetas, menciones y reacciones para gestionar la colaboración.
+
+## Discusiones
+
+Las discusiones están diseñadas para conversaciones que no están necesariamente vinculadas al código—, como preguntas y respuestas, ideas o comentarios generales.
+
+### Habilitar discusiones en repo
+
+![[Pasted image 20261122223356.png|468]]
+
+![[Pasted image 20261122223404.png]]
+
+- Se pueden seleccionar distintas categorias de discusiones
