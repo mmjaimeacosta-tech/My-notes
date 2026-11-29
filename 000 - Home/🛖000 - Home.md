@@ -6,8 +6,8 @@
 
 ### 📌 Accesos Rápidos
 - [[🔐Ciberseguridad]]
-- [[🧑🏻‍💻​JavaScript]]
-- [[🐙 Git y control de versiones]]
+- [[｡🇯‌🇸‌ JavaScript]]
+- [[𖦥 Git y control de versiones]]
 
 ---
 

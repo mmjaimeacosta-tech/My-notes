@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "000 - Home/Ciberseguridad/🔐Ciberseguridad.md",
+                "file": "000 - Home/Programación/♨️Java.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "🔐Ciberseguridad"
+              "title": "♨️Java"
             }
           }
         ]
@@ -167,13 +167,23 @@
               "icon": "lucide-list",
               "title": "Esquema"
             }
+          },
+          {
+            "id": "0a66cf8734983917",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -197,30 +207,41 @@
       "tasknotes:Crear nueva tarea": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "9c4765543909ea73",
   "lastOpenFiles": [
-    "000 - Home/Programación/Drawing 2026-11-17 12.28.22.excalidraw.md",
-    "000 - Home/Programación/🐙 Git y control de versiones.md",
-    "000 - Home/Adjuntos/Pasted image 20261122223404.png",
-    "000 - Home/Adjuntos/Pasted image 20261122223356.png",
-    "000 - Home/Adjuntos/Pasted image 20261122223121.png",
-    "000 - Home/Adjuntos/Pasted image 20261122223016.png",
-    "000 - Home/Adjuntos/Pasted image 20261122180034.png",
-    "000 - Home/Adjuntos/Pasted image 20261122152426.png",
-    "000 - Home/Adjuntos/Pasted image 20261122152355.png",
-    "000 - Home/Adjuntos/Pasted image 20261122142904.png",
-    "000 - Home/Notas diarias/2026-11-20.md",
-    "000 - Home/Adjuntos/Pasted image 20261120121120.png",
-    "000 - Home/Adjuntos/Pasted image 20261120112646.png",
-    "000 - Home/Notas diarias/2026-11-18.md",
-    "000 - Home/Notas diarias/2026-11-19.md",
-    "000 - Home/Notas diarias/2026-11-17.md",
-    "000 - Home/Programación/Sin título.canvas",
-    "000 - Home/TaskNotes/Tasks/Terminar parte 1 de curso Git y GitHub.md",
+    "000 - Home/Programación/𖦥 Git y control de versiones.md",
+    "000 - Home/Programación/｡🇯‌🇸‌ JavaScript.md",
+    "000 - Home/Programación/♨️Java.md",
+    "000 - Home/Notas diarias/2026-11-27.md",
+    "000 - Home/Adjuntos/Pasted image 20261127131551.png",
+    "000 - Home/Ciberseguridad/🔐Ciberseguridad.md",
+    "000 - Home/Notas diarias/2026-11-26.md",
+    "000 - Home/Adjuntos/Pasted image 20261126154234.png",
+    "000 - Home/Notas diarias/2026-11-25.md",
+    "000 - Home/Adjuntos/Pasted image 20261125105003.png",
+    "000 - Home/Adjuntos/Pasted image 20261125104229.png",
+    "000 - Home/Adjuntos/Pasted image 20261125103708.png",
+    "000 - Home/Adjuntos/Pasted image 20261125103529.png",
+    "000 - Home/Adjuntos/Pasted image 20261125103449.png",
+    "000 - Home/Adjuntos/Pasted image 20261125102512.png",
+    "000 - Home/Adjuntos/Pasted image 20261125102129.png",
+    "000 - Home/Notas diarias/2026-11-24.md",
+    "000 - Home/Adjuntos/Pasted image 20261124140722.png",
     "000 - Home/Notas diarias/2026-11-13.md",
     "000 - Home/Notas diarias/2026-11-12.md",
-    "000 - Home/Notas diarias/2026-11-10.md",
     "000 - Home/Notas diarias/2026-11-11.md",
+    "000 - Home/Notas diarias/2026-11-10.md",
+    "000 - Home/Notas diarias/2026-11-19.md",
+    "000 - Home/Notas diarias/2026-11-20.md",
+    "000 - Home/Notas diarias/2026-11-23.md",
+    "000 - Home/🛖000 - Home.md",
+    "000 - Home/TaskNotes/Views/agenda-default.base",
+    "000 - Home/TaskNotes/Start Here.md",
+    "000 - Home/Notas diarias/2026-11-18.md",
+    "000 - Home/Notas diarias/2026-11-17.md",
+    "000 - Home/Programación/Drawing 2026-11-17 12.28.22.excalidraw.md",
+    "000 - Home/Programación/Sin título.canvas",
+    "000 - Home/TaskNotes/Tasks/Terminar parte 1 de curso Git y GitHub.md",
     "TaskNotes/Views/relationships.base",
     "TaskNotes/Views/pomodoro-stats.base",
     "TaskNotes/Views/agenda-default.base",
@@ -230,22 +251,11 @@
     "TaskNotes/Views/mini-calendar-default.base",
     "TaskNotes/Views",
     "TaskNotes",
-    "000 - Home/🛖000 - Home.md",
-    "000 - Home/TaskNotes/Views/mini-calendar-default.base",
     "Sin título.canvas",
-    "000 - Home/Programación/🧑🏻‍💻​JavaScript.md",
-    "000 - Home/TaskNotes/Start Here.md",
     "Crear una tarea vinculada a la nota de un proyecto activo.md",
     "TaskNotes/Programar una tarea de planificación de 20 minutos para el próximo lunes.md",
     "TaskNotes/Crear una tarea vinculada a la nota de un proyecto activo.md",
     "TaskNotes/Crear una tarea de la bandeja de entrada de TaskNotes que venza mañana.md",
-    "000 - Home/Gestión de aprendizaje.md",
-    "000 - Home/Notas diarias/2026-11-09.md",
-    "000 - Home/Ciberseguridad/🔐Ciberseguridad.md",
-    "Excalidraw/Drawing 2026-11-10 01.51.21.excalidraw.md",
-    "repo.md",
-    "000 - Home/Programación/2026-11-09 - Clase Git.md",
-    "000 - Home/Programación/dmdc.md",
     "000 - Home/Sin nombre/Sin título.canvas",
     "Sin título 1.canvas"
   ]
